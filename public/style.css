@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #0a1b1b;
+  margin: 0;
+  padding: 40px 16px;
+  color: #fbf7f7;
+}
+
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+  background: #1C3B3B;
+  border: 1px solid #F2F4F3;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.rodape {
+  max-width: 560px;
+  margin: 20px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.rodape-nome {
+  font-size: 13px;
+  color: #f5f0f0;
+}
+
+.rodape-icones {
+  display: flex;
+  gap: 20px;
+}
+
+.rodape-icones a {
+  color: #f8f4f4;
+  display: flex;
+}
+
+.rodape-icones a:hover {
+  color: #1d1d1d;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+}
+
+.subtitulo {
+  color: #faf7f7;
+  margin: 0 0 24px;
+  font-size: 14px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 16px;
+}
+
+textarea, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #f3efef;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #305e5e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #468484;
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.erro {
+  margin-top: 16px;
+  padding: 10px 12px;
+  background: #5dacac;
+  color: #0a1b1b;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.resultado {
+  margin-top: 28px;
+  border-top: 1px solid #b8fafa;
+  padding-top: 20px;
+}
+
+.resultado h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+.comparacao {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.coluna {
+  flex: 1;
+  min-width: 220px;
+}
+
+.coluna h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #999;
+  margin: 0 0 8px;
+}
+
+.coluna-final h3 {
+  color: #fafbfb;
+  font-weight: 700;
+}
+
+#textoRascunho {
+  color: #f9f7f7;
+}
+
+.coluna-final pre {
+  border-color: #1d1d1d;
+}
+
+#textoGerado, #textoRascunho {
+  white-space: pre-wrap;
+  background: #023f43;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 14px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+#botaoCopiar {
+  background: #fff;
+  color: #1d1d1d;
+  border: 1px solid #ffffff;
+}
+
+#botaoCopiar:hover {
+  background: #0fa685;
+}

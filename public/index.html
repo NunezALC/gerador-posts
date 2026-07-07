@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gerador de Postagens Automáticas</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Gerador de Postagens Automáticas</h1>
+    <p class="subtitulo">Digite o assunto, escolha a rede social e receba o post pronto.</p>
+
+    <label for="assunto">Assunto do post</label>
+    <textarea id="assunto" rows="3" placeholder="Ex: phrasal verbs que uso todo dia, ou position: sticky no CSS"></textarea>
+
+    <label for="rede">Rede social</label>
+    <select id="rede">
+      <option value="linkedin">LinkedIn</option>
+      <option value="instagram">Instagram</option>
+      <option value="twitter">Twitter / X</option>
+    </select>
+
+    <button id="botaoGerar">Gerar</button>
+
+    <div id="mensagemErro" class="erro" hidden></div>
+
+    <section id="resultado" class="resultado" hidden>
+      <h2>Post pronto <span id="redeGerada"></span></h2>
+
+      <div class="comparacao">
+        <div class="coluna">
+          <h3>Antes (rascunho)</h3>
+          <pre id="textoRascunho"></pre>
+        </div>
+        <div class="coluna coluna-final">
+          <h3>Depois (revisado)</h3>
+          <pre id="textoGerado"></pre>
+        </div>
+      </div>
+
+      <button id="botaoCopiar">Copiar versão final</button>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <span class="rodape-nome">Desenvolvido por Dorgivaldo Nunes</span>
+    <div class="rodape-icones">
+    <a href="https://www.linkedin.com/in/dorgivaldo-nunes/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+        <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.14 1.45-2.14 2.94v5.66H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z"/>
+      </svg>
+    </a>
+    <a href="https://github.com/NunezALC" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+        <path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.55 2.34 1.1 2.91.84.09-.66.35-1.1.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/>
+      </svg>
+    </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
